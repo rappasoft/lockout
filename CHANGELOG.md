@@ -2,7 +2,11 @@
 
 All notable changes to `lockout` will be documented in this file
 
-## [Unreleased]
+## [6.1.1] - 2027-01-01
+
+### Changed
+- Test Laravel 12 on PHP 8.2–8.5 and Laravel 13 on PHP 8.3–8.6. Retire Laravel 11 CI jobs and their advisory exceptions while retaining runtime compatibility.
+- Correct the v6 documentation and clarify the default HTTP methods blocked during lockout.
 
 ## [6.1.0] - 2026-10-09
 
@@ -84,7 +88,8 @@ All notable changes to `lockout` will be documented in this file
 
 - Initial release
 
-[Unreleased]: https://github.com/rappasoft/lockout/compare/v6.1.0...master
+[Unreleased]: https://github.com/rappasoft/lockout/compare/v6.1.1...master
+[6.1.1]: https://github.com/rappasoft/lockout/compare/v6.1.0...v6.1.1
 [6.1.0]: https://github.com/rappasoft/lockout/compare/v6.0.0...v6.1.0
 [6.0.0]: https://github.com/rappasoft/lockout/compare/v5.0.0...v6.0.0
 [5.0.0]: https://github.com/rappasoft/lockout/compare/v4.0.0...v5.0.0

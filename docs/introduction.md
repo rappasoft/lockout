@@ -39,7 +39,7 @@ composer require rappasoft/lockout
 APP_READ_ONLY=true
 ```
 
-3. That's it! Your application is now in read-only mode.
+3. If you cache configuration, rebuild it and restart long-running workers. Lockout blocks POST, PUT, PATCH and DELETE requests by default.
 
 ## Use Cases
 
@@ -52,11 +52,11 @@ APP_READ_ONLY=true
 ## Requirements
 
 - PHP 8.2+
-- Laravel 11.x, 12.x, or 13.x (Laravel 13 requires PHP 8.3+)
+- Laravel 12.x or 13.x (Laravel 13 requires PHP 8.3+). Laravel 11 remains compatible but has reached the end of security support.
 
 ## Documentation
 
-- [Installation](installation.md)
-- [Configuration](configuration.md)
-- [Usage](usage.md)
-- [Changelog](changelog.md)
+- [Installation](https://rappasoft.com/docs/lockout/v6/installation)
+- [Configuration](https://rappasoft.com/docs/lockout/v6/configuration)
+- [Usage](https://rappasoft.com/docs/lockout/v6/usage)
+- [Changelog](https://rappasoft.com/docs/lockout/v6/changelog)

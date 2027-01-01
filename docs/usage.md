@@ -13,7 +13,7 @@ Add to your `.env` file:
 APP_READ_ONLY=true
 ```
 
-By default, only pages accessed with GET requests will be allowed. All other request types (POST, PUT, PATCH, DELETE) will be blocked with a 401 Unauthorized response.
+By default, Lockout blocks POST, PUT, PATCH and DELETE requests with a 401 Unauthorized response. Other methods remain available. Add any GET routes that modify data to `pages`. The middleware applies to HTTP requests. Queue workers and console commands can still write data.
 
 ### Disable Lockout
 
@@ -31,7 +31,7 @@ php artisan lockout:disable
 
 ### Allow Login During Lockout
 
-To allow users to log in and view secure areas (but still only allow GET requests after login):
+Allow POST requests to the configured login and logout paths while keeping the other restrictions in place.
 
 ```bash
 APP_READ_ONLY_LOGIN=true

@@ -1,6 +1,6 @@
 ---
-title: v5
-slogan: A simple .env flag that can place your application into read-only mode. By default only get requests are allowed. You can optionally allow authentication.
+title: v6
+slogan: Block write requests in Laravel with a single environment setting.
 githubUrl: https://github.com/rappasoft/lockout
 branch: master
 ---

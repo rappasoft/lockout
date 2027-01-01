@@ -27,7 +27,7 @@ Enable or disable lockout mode.
 ```
 
 #### `allow_login`
-Allow users to log in during lockout (only GET requests allowed after login).
+Allow POST requests to the configured login and logout paths during lockout. Other restrictions still apply.
 
 **Default:** `env('APP_READ_ONLY_LOGIN', false)`
 
