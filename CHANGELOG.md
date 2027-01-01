@@ -4,6 +4,10 @@ All notable changes to `lockout` will be documented in this file
 
 ## [Unreleased]
 
+### Changed
+- Test Laravel 12 on PHP 8.2–8.5 and Laravel 13 on PHP 8.3–8.6. Retire Laravel 11 CI jobs and their advisory exceptions while retaining runtime compatibility.
+- Correct the v6 documentation and clarify the default HTTP methods blocked during lockout.
+
 ## [6.1.0] - 2026-10-09
 
 ### Added

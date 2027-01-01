@@ -24,5 +24,7 @@ composer require rappasoft/lockout
 
 Lockout 6 requires PHP 8.2 or higher. Laravel 13 requires PHP 8.3 or higher.
 
-Laravel 11 remains compatible with Lockout, but has reached the end of its security support. For production applications, use a patched Laravel 12 or 13 release. Laravel 11 compatibility tests allow only its known unpatched framework advisories: `PKSA-d5tc-s1qs-h781`, `PKSA-m5cs-t1y6-qpcs`, `PKSA-3r5d-mb8f-1qw9`, and `PKSA-mdq4-51ck-6kdq`. These exceptions are confined to CI and are not part of the package configuration.
+Use the latest patched Laravel 12 or 13 release with a [supported PHP version](https://www.php.net/supported-versions.php). CI tests Laravel 12 on PHP 8.2–8.5 and Laravel 13 on PHP 8.3–8.6.
+
+Laravel 11 remains compatible but has reached the end of [security support](https://laravel.com/docs/releases#support-policy). CI no longer tests it. If Composer blocks installation on Laravel 11, upgrade Laravel and keep Composer's security checks enabled.
 

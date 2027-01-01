@@ -9,7 +9,11 @@
 
 ### Enjoying this package? [Buy me a beer 🍺](https://www.buymeacoffee.com/rappasoft)
 
-A simple .env flag that can place your application into read-only mode. By default only get requests are allowed. You can optionally allow authentication.
+Set `APP_READ_ONLY=true` to block POST, PUT, PATCH and DELETE requests by default. Set `APP_READ_ONLY_LOGIN=true` to allow login and logout requests during maintenance. Lockout applies to HTTP requests. Queue workers and console commands can still write data.
+
+## Requirements
+
+Lockout 6.1+ requires PHP 8.2 or later with Laravel 11 or 12, or PHP 8.3 or later with Laravel 13. Use the latest patched Laravel 12 or 13 release. Laravel 11 has reached the end of security support. See the [compatibility table](docs/installation.md).
 
 ## Installation
 
